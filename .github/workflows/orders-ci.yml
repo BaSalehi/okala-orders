@@ -19,6 +19,8 @@ jobs:
           python-version-file: .python-version
       - run: pip install -r requirements-dev.txt
       - run: ruff check .
+        env:
+          RUFF_OUTPUT_FORMAT: concise
       - run: ruff format --check .
 
   test:
