@@ -1,3 +1,4 @@
+import os
 """Cart totals for Okala orders. Prices are in toman."""
 
 FREE_DELIVERY_FROM = 500_000
